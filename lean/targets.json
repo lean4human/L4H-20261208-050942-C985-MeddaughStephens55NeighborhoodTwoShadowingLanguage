@@ -24,6 +24,30 @@
           "value": "该判据用有限词的语言成员关系，以及两类窗口各自与同一个起始块的相容性，刻画对整条伪轨道的统一控制。"
         }
       },
+      "review": {
+        "boundary_cases": "Time zero belongs to every input horizon and anchors both outputs. At horizon zero there are no positive times to color. Repeating a word or tracer is allowed. With an empty carrier, there are no pseudo-orbits or locally admissible input words.",
+        "correspondence": {
+          "conclusion": "Neighborhood 2-shadowing is equivalent to the anchored two-color language criterion in both coordinate domains.",
+          "correspondence": "The finite coloring is the proposed characterization of the open-ended question. Its language witnesses and every ordered quantifier match the frozen manuscript.",
+          "definitions": "The infimum printed in Section 2 over disagreeing windows is zero for distinct sequences, because every sufficiently large window disagrees. The target uses a genuine compatible metric. Compactness of the closed subshift over the finite discrete alphabet identifies the metric and product uniformities. Natural-time pseudo-orbits and finite words use the paper's conventions.",
+          "hypotheses": "Finite discrete alphabet, closed subshifts with integer or natural-number coordinates, compatible metrics and natural-time pseudo-orbits.",
+          "reviewer": "site-review-yDDO6oOYZbHaM0HGjzVlwH0yA1DFJasTyfjDrcFAvrk",
+          "scope": "The criterion uses language membership at arbitrary finite horizons. It includes the forward-shift convention of Section 2.",
+          "source_statement": "arXiv:2509.04312v1, Question 5.5 (https://arxiv.org/html/2509.04312v1#S5.Thmtheorem5), Definition 2.1, and Section 2 paragraphs 11–12."
+        },
+        "dependencies": "Mathlib Subshift, Function.iterate, Finset, Metric.diam and Metric.infDist. The submitted Lean proposition is the conjunction of two metric-to-language equivalences.",
+        "domains": "Finite discrete alphabet, closed subshifts with integer or natural-number coordinates, compatible metrics and natural-time pseudo-orbits.",
+        "evidence": {
+          "audit_sha256": "628af980d0c060f7658402ddabd5bf85b2253d853366da0079ae5b6349be1828",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b9dbefecb28a68a486f6251d3f5d0f1d547102cc0fe3048ae61c4ec80becd5e6"
+        },
+        "nonvacuity": "For a given pseudo-orbit its time-zero point exists, each tracing set must be nonempty, and each proposed extension occurs in an actual configuration.",
+        "preparer": "site-publication-b349c0193a7502caddec247ba6b479de9f5fe68a",
+        "reviewer": "site-review-yDDO6oOYZbHaM0HGjzVlwH0yA1DFJasTyfjDrcFAvrk",
+        "source_sha256": "bcc92e2c2e83850cebe891f901f477e4e4b942c879c16e80231aa78c8006000a",
+        "target_digest": "41aa41d0f006d68907b6e6ecaf291e015133cf718b36f8254784d83edd5ac0e2"
+      },
       "source": {
         "authors": [
           "Jonathan Meddaugh",
@@ -35,7 +59,7 @@
         "revision": "b349c0193a7502caddec247ba6b479de9f5fe68a",
         "sha256": "bcc92e2c2e83850cebe891f901f477e4e4b942c879c16e80231aa78c8006000a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "41aa41d0f006d68907b6e6ecaf291e015133cf718b36f8254784d83edd5ac0e2"
     }
   }

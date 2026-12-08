@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Time zero belongs to every input horizon and anchors both outputs. At horizon zero there are no positive times to color. Repeating a word or tracer is allowed. With an empty carrier, there are no pseudo-orbits or locally admissible input words.",
+      "clause": "domain",
+      "conclusion": "The first equivalence holds uniformly over this domain.",
+      "definitions": "Subshift A ℤ is closed and invariant under all integer shifts. shiftOne is the actual left shift by one.",
+      "dependencies": "Mathlib Subshift, Function.iterate, Finset, Metric.diam and Metric.infDist. The submitted Lean proposition is the conjunction of two metric-to-language equivalences.",
+      "hypotheses": "The infimum printed in Section 2 over disagreeing windows is zero for distinct sequences, because every sufficiently large window disagrees. The target uses a genuine compatible metric. Compactness of the closed subshift over the finite discrete alphabet identifies the metric and product uniformities.",
+      "nonvacuity": "A singleton constant subshift supplies an instance. An empty carrier makes both sides vacuous.",
+      "quantifiers": "Every finite discrete alphabet, two-sided subshift, and compatible metric is quantified.",
+      "scope_and_credit": "Jonathan Meddaugh and Elyssa Stephens pose Question 5.5 in arXiv:2509.04312v1 (4 September 2025). Section 3 gives sufficient conditions. TrureTuring contributors give the two-sided equivalence for every positive finite tracing bound at 3ce4a1dcbf904044db85d3f5f13d9a0ae92f5871. The accompanying Lean proof also gives both implications for forward subshifts at bound two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Time zero belongs to every input horizon and anchors both outputs. At horizon zero there are no positive times to color. Repeating a word or tracer is allowed. With an empty carrier, there are no pseudo-orbits or locally admissible input words.",
+      "clause": "pseudo_orbit",
+      "conclusion": "The shadowing condition applies to every qualifying sequence.",
+      "definitions": "The transition tests d(σ x_i,x_{i+1}) at each natural time with strict inequality.",
+      "dependencies": "Mathlib Subshift, Function.iterate, Finset, Metric.diam and Metric.infDist. The submitted Lean proposition is the conjunction of two metric-to-language equivalences.",
+      "hypotheses": "Every term lies in the same subshift.",
+      "nonvacuity": "Actual forward orbits meet every positive tolerance.",
+      "quantifiers": "Choose one positive δ after ε and before all sequences.",
+      "scope_and_credit": "Jonathan Meddaugh and Elyssa Stephens pose Question 5.5 in arXiv:2509.04312v1 (4 September 2025). Section 3 gives sufficient conditions. TrureTuring contributors give the two-sided equivalence for every positive finite tracing bound at 3ce4a1dcbf904044db85d3f5f13d9a0ae92f5871. The accompanying Lean proof also gives both implications for forward subshifts at bound two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Time zero belongs to every input horizon and anchors both outputs. At horizon zero there are no positive times to color. Repeating a word or tracer is allowed. With an empty carrier, there are no pseudo-orbits or locally admissible input words.",
+      "clause": "fixed_tracers",
+      "conclusion": "The forward iterates of its members cover all times.",
+      "definitions": "Finite image infimum distance with nonempty image gives the strict pointwise distance test.",
+      "dependencies": "Mathlib Subshift, Function.iterate, Finset, Metric.diam and Metric.infDist. The submitted Lean proposition is the conjunction of two metric-to-language equivalences.",
+      "hypotheses": "The set has cardinality at most two and initial diameter strictly below ε.",
+      "nonvacuity": "A singleton is allowed and has diameter zero.",
+      "quantifiers": "One finite set is chosen before all times, with a member that can depend on time.",
+      "scope_and_credit": "Jonathan Meddaugh and Elyssa Stephens pose Question 5.5 in arXiv:2509.04312v1 (4 September 2025). Section 3 gives sufficient conditions. TrureTuring contributors give the two-sided equivalence for every positive finite tracing bound at 3ce4a1dcbf904044db85d3f5f13d9a0ae92f5871. The accompanying Lean proof also gives both implications for forward subshifts at bound two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Time zero belongs to every input horizon and anchors both outputs. At horizon zero there are no positive times to color. Repeating a word or tracer is allowed. With an empty carrier, there are no pseudo-orbits or locally admissible input words.",
+      "clause": "local_words",
+      "conclusion": "All locally admissible words pass the coloring test with N specialized to two.",
+      "definitions": "The input is indexed by [-m,n+m]. LocallyAdmissible checks each centered block through n, using actual occurrences.",
+      "dependencies": "Mathlib Subshift, Function.iterate, Finset, Metric.diam and Metric.infDist. The submitted Lean proposition is the conjunction of two metric-to-language equivalences.",
+      "hypotheses": "Require m ≥ k and require each block to belong to the subshift language.",
+      "nonvacuity": "Every carrier point yields admissible input words at all these radii and horizons.",
+      "quantifiers": "The local radius m is chosen after k and before the horizon n and input word.",
+      "scope_and_credit": "Jonathan Meddaugh and Elyssa Stephens pose Question 5.5 in arXiv:2509.04312v1 (4 September 2025). Section 3 gives sufficient conditions. TrureTuring contributors give the two-sided equivalence for every positive finite tracing bound at 3ce4a1dcbf904044db85d3f5f13d9a0ae92f5871. The accompanying Lean proof also gives both implications for forward subshifts at bound two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Time zero belongs to every input horizon and anchors both outputs. At horizon zero there are no positive times to color. Repeating a word or tracer is allowed. With an empty carrier, there are no pseudo-orbits or locally admissible input words.",
+      "clause": "anchored_colors",
+      "conclusion": "Both colors admit an extension matching the initial block and their respective windows.",
+      "definitions": "AnchoredExtendible checks the time-zero block and the centered restrictions of the same word in the class. AnchoredColoring quantifies over Fin 2 in the target.",
+      "dependencies": "Mathlib Subshift, Function.iterate, Finset, Metric.diam and Metric.infDist. The submitted Lean proposition is the conjunction of two metric-to-language equivalences.",
+      "hypotheses": "The candidate word belongs to the language on [-k,n+k].",
+      "nonvacuity": "Even an empty class needs an anchored word. The same word can serve both classes.",
+      "quantifiers": "For each color, existentially choose one word and quantify over all of its positive times and all window sites.",
+      "scope_and_credit": "Jonathan Meddaugh and Elyssa Stephens pose Question 5.5 in arXiv:2509.04312v1 (4 September 2025). Section 3 gives sufficient conditions. TrureTuring contributors give the two-sided equivalence for every positive finite tracing bound at 3ce4a1dcbf904044db85d3f5f13d9a0ae92f5871. The accompanying Lean proof also gives both implications for forward subshifts at bound two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Time zero belongs to every input horizon and anchors both outputs. At horizon zero there are no positive times to color. Repeating a word or tracer is allowed. With an empty carrier, there are no pseudo-orbits or locally admissible input words.",
+      "clause": "forward",
+      "conclusion": "The second branch is the same equivalence for natural-coordinate subshifts.",
+      "definitions": "Finite prefixes represent words on [0,n+m] and [0,n+k]. forwardIndex reads each forward window and each color must match time zero.",
+      "dependencies": "Mathlib Subshift, Function.iterate, Finset, Metric.diam and Metric.infDist. The submitted Lean proposition is the conjunction of two metric-to-language equivalences.",
+      "hypotheses": "Section 2 applies its terminology to forward shifts. Every occurring forward word can be read at the origin after a nonnegative shift.",
+      "nonvacuity": "The argument accommodates closed forward-invariant carriers and in particular covers onto forward subshifts.",
+      "quantifiers": "The forward branch keeps the same k,m,n,w order and the same two-color quantifiers.",
+      "scope_and_credit": "Jonathan Meddaugh and Elyssa Stephens pose Question 5.5 in arXiv:2509.04312v1 (4 September 2025). Section 3 gives sufficient conditions. TrureTuring contributors give the two-sided equivalence for every positive finite tracing bound at 3ce4a1dcbf904044db85d3f5f13d9a0ae92f5871. The accompanying Lean proof also gives both implications for forward subshifts at bound two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Time zero belongs to every input horizon and anchors both outputs. At horizon zero there are no positive times to color. Repeating a word or tracer is allowed. With an empty carrier, there are no pseudo-orbits or locally admissible input words.",
+      "clause": "equivalence",
+      "conclusion": "This explicit language criterion answers the open-ended Question 5.5.",
+      "definitions": "The condition calls only for finite words, language membership, restrictions and colors. Uniform radii are used at each horizon.",
+      "dependencies": "Mathlib Subshift, Function.iterate, Finset, Metric.diam and Metric.infDist. The submitted Lean proposition is the conjunction of two metric-to-language equivalences.",
+      "hypotheses": "Left shift, finite discrete alphabet, closed invariant carrier and product-compatible metric.",
+      "nonvacuity": "The characterization permits both nontrivial shadowing examples and failures. It makes no assertion of decidability for arbitrary languages.",
+      "quantifiers": "Both implications hold separately for each subshift and metric in each coordinate domain.",
+      "scope_and_credit": "Jonathan Meddaugh and Elyssa Stephens pose Question 5.5 in arXiv:2509.04312v1 (4 September 2025). Section 3 gives sufficient conditions. TrureTuring contributors give the two-sided equivalence for every positive finite tracing bound at 3ce4a1dcbf904044db85d3f5f13d9a0ae92f5871. The accompanying Lean proof also gives both implications for forward subshifts at bound two.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b9dbefecb28a68a486f6251d3f5d0f1d547102cc0fe3048ae61c4ec80becd5e6",
+  "repository": "lean4human/L4H-20261208-050942-C985-MeddaughStephens55NeighborhoodTwoShadowingLanguage",
+  "reviewer_operation": "site-review-yDDO6oOYZbHaM0HGjzVlwH0yA1DFJasTyfjDrcFAvrk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Question 5.5 specifies the property to characterize and the language as the form of characterization. Definition 2.1 and Section 2 specify the tracer, subshift and language conventions. The frozen proposition gives a full biconditional and uses only finite words on its language side. Section 3's sufficient results concern narrower classes. The infimum printed in Section 2 over disagreeing windows is zero for distinct sequences, because every sufficiently large window disagrees. The target uses a genuine compatible metric. Compactness of the closed subshift over the finite discrete alphabet identifies the metric and product uniformities.",
+  "source_digest": "bcc92e2c2e83850cebe891f901f477e4e4b942c879c16e80231aa78c8006000a",
+  "target_id": "proposition"
+}
