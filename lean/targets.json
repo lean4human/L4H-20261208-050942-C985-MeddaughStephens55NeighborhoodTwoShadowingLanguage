@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-050942-C985-MeddaughStephens55NeighborhoodTwoShadowingLanguage",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let \\(X\\) be a two-sided subshift over a finite alphabet, with shift \\(\\sigma\\) and a metric \\(d\\) compatible with the product topology on \\(X\\). Write \\(\\mathcal B(X)\\) for the finite words occurring in points of \\(X\\).\n\nNeighborhood 2-shadowing means that for every \\(\\varepsilon>0\\) there is \\(\\delta>0\\) such that every sequence \\((x_i)_{i\\ge0}\\) in \\(X\\) with \\(d(\\sigma x_i,x_{i+1})<\\delta\\) for all \\(i\\ge0\\) has a fixed nonempty set \\(S\\subseteq X\\) with \\(|S|\\le2\\) and \\(\\operatorname{diam}(S)<\\varepsilon\\). For every \\(i\\ge0\\), some \\(s\\in S\\) must satisfy \\(d(\\sigma^i s,x_i)<\\varepsilon\\).\n\nIs neighborhood 2-shadowing equivalent to the following language condition for every such \\(X\\)? For each \\(k\\ge0\\) there is one \\(m\\ge k\\) such that, for every \\(n\\ge0\\) and every word \\(w\\) on \\([-m,n+m]\\) with \\(w|_{[i-m,i+m]}\\in\\mathcal B(X)\\) at each time \\(i=0,\\ldots,n\\), the times \\(1,\\ldots,n\\) can be colored with two colors. For each color there must be a word \\(u\\in\\mathcal B(X)\\) indexed by \\([-k,n+k]\\) that agrees with \\(w\\) on \\([-k,k]\\) and on \\([i-k,i+k]\\) at every time of that color. The agreement at time zero applies to both words, even if a color is unused.\n\nFor a forward subshift \\(X\\subseteq\\mathcal A^{\\mathbb N}\\), ask the same equivalence with the word intervals \\([0,n+m]\\) and \\([0,n+k]\\), the windows \\([i,i+m]\\) and \\([i,i+k]\\), and the initial window \\([0,k]\\).",
+          "title": "Meddaugh–Stephens Question 5.5 on a Language Criterion for Neighborhood 2-Shadowing",
+          "value": "The criterion expresses uniform control of an infinite pseudo-orbit through membership of finite words and compatibility of two classes of windows with a common initial block."
+        },
+        "zh": {
+          "statement": "设 \\(X\\) 是有限字母表上的双侧子移位，\\(\\sigma\\) 为移位，\\(d\\) 是与 \\(X\\) 上的积拓扑相容的度量。记 \\(\\mathcal B(X)\\) 为在 \\(X\\) 的点中出现的有限词的集合。\n\n邻域 2-跟踪是指对每个 \\(\\varepsilon>0\\)，存在 \\(\\delta>0\\)，使任意满足 \\(d(\\sigma x_i,x_{i+1})<\\delta\\)（\\(i\\ge0\\)）的点列 \\((x_i)_{i\\ge0}\\) 都有一个固定的非空集合 \\(S\\subseteq X\\)，且 \\(|S|\\le2\\)、\\(\\operatorname{diam}(S)<\\varepsilon\\)。每个时刻 \\(i\\ge0\\) 都须有某个 \\(s\\in S\\) 满足 \\(d(\\sigma^i s,x_i)<\\varepsilon\\)。\n\n对每个这样的 \\(X\\)，邻域 2-跟踪是否等价于以下语言条件？对每个 \\(k\\ge0\\)，存在一个 \\(m\\ge k\\)，使得对任意 \\(n\\ge0\\) 以及任意定义在 \\([-m,n+m]\\) 上的词 \\(w\\)，只要每个 \\(i=0,\\ldots,n\\) 都满足 \\(w|_{[i-m,i+m]}\\in\\mathcal B(X)\\)，就能用两种颜色给时刻 \\(1,\\ldots,n\\) 染色。对每种颜色，都须有一个定义在 \\([-k,n+k]\\) 上的语言词 \\(u\\in\\mathcal B(X)\\)，在 \\([-k,k]\\) 上及该颜色所有时刻的 \\([i-k,i+k]\\) 上与 \\(w\\) 一致。即使某种颜色未被使用，对应的词也须在起始窗口上与 \\(w\\) 一致。\n\n对前向子移位 \\(X\\subseteq\\mathcal A^{\\mathbb N}\\)，问相应的等价是否成立。两类词的区间改为 \\([0,n+m]\\) 和 \\([0,n+k]\\)，时刻 \\(i\\) 的窗口改为 \\([i,i+m]\\) 和 \\([i,i+k]\\)，起始窗口改为 \\([0,k]\\)。",
+          "title": "Meddaugh–Stephens 问题 5.5 的邻域 2-跟踪语言判据",
+          "value": "该判据用有限词的语言成员关系，以及两类窗口各自与同一个起始块的相容性，刻画对整条伪轨道的统一控制。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jonathan Meddaugh",
+          "Elyssa Stephens"
+        ],
+        "locator": "arXiv:2509.04312v1, §5, Question 5.5. Definitions and the forward-shift convention in §2.",
+        "path": "README.md",
+        "prior_credit": "Meddaugh and Stephens posed Question 5.5 and proved sufficient conditions in §3. The TrureTuring contributors proved the two-sided criterion for every positive finite tracing order at the cited commit. The accompanying formalization proves the forward-subshift version with two colors.",
+        "revision": "b349c0193a7502caddec247ba6b479de9f5fe68a",
+        "sha256": "bcc92e2c2e83850cebe891f901f477e4e4b942c879c16e80231aa78c8006000a"
+      },
+      "state": "preparing",
+      "target_digest": "41aa41d0f006d68907b6e6ecaf291e015133cf718b36f8254784d83edd5ac0e2"
+    }
+  }
 }
